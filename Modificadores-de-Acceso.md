@@ -1,7 +1,3 @@
-
-
-### Modificadores de Acceso
-
 Especifica qué clases pueden acceder a una clase dada y sus campos, constructores y métodos. Los modificadores de acceso se pueden especificar por separado para una clase, sus constructores, campos, métodos etc. 
 
 Las clases, campos, constructores y métodos pueden tener uno de cuatro modificadores de acceso Java diferentes:
