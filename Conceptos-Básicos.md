@@ -12,3 +12,10 @@ Desde cualquier clase dentro del mismo paquete. | Si | Si | Si | No |
 Desde las subclases o clase hija dentro del mismo paquete. | Si | Si | Si | No | 
 Desde las subclases clase hija fuera del paquete. | Si | Si (por herencia) | No | No |
 Desde cualquier clase fuera del paquete. | Si | No | No | No |
+
+En el ejemplo podemos ver que el método listarAutos() es accesible desde afuera de la estructura en la cual se encuentra ya que su modificador de acceso es **public**, por lo tanto es de **acceso público** 
+
+    public void cambiarNombre(String nombreNuevo) {
+		// TODO Auto-generated method stub
+		this.nombre=nombreNuevo;		
+	}
